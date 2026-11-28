@@ -62,64 +62,69 @@ I’m curious about how things work and passionate about building things that ma
   <tr>
     <td width="24%"><strong>Programming</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/python" width="18" alt="Python logo" /> Python &nbsp;&nbsp; <code>SQL</code> &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/php" width="18" alt="PHP logo" /> PHP &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/javascript" width="18" alt="JavaScript logo" /> JavaScript
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
     </td>
   </tr>
   <tr>
     <td><strong>Backend & web</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/laravel" width="18" alt="Laravel logo" /> Laravel &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/mysql" width="18" alt="MySQL logo" /> MySQL &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/html5" width="18" alt="HTML5 logo" /> HTML &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/css3" width="18" alt="CSS3 logo" /> CSS
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS" />
     </td>
   </tr>
   <tr>
     <td><strong>Data & analytics</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/powerbi" width="18" alt="Power BI logo" /> Power BI &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/microsoftexcel" width="18" alt="Microsoft Excel logo" /> Excel &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/python" width="18" alt="Python logo" /> Python &nbsp;&nbsp;
-      <code>SQL</code>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" />
+      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&amp;logo=microsoftexcel&amp;logoColor=white" alt="Excel" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
     </td>
   </tr>
   <tr>
     <td><strong>Databases & data platforms</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/mysql" width="18" alt="MySQL logo" /> MySQL &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/microsoftsqlserver" width="18" alt="Microsoft SQL Server logo" /> Microsoft SQL Server &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/googlebigquery" width="18" alt="Google BigQuery logo" /> BigQuery &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/amazonaws" width="18" alt="AWS logo" /> AWS Glue
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="Microsoft SQL Server" />
+      <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white" alt="Google BigQuery" />
+      <img src="https://img.shields.io/badge/AWS%20Glue-232F3E?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" alt="AWS Glue" />
     </td>
   </tr>
   <tr>
     <td><strong>Product & learning platforms</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/moodle" width="18" alt="Moodle logo" /> Moodle &nbsp;&nbsp;
-      <span>SCORM</span> &nbsp;&nbsp; <span>SSO/SAML</span> &nbsp;&nbsp; Articulate Rise 360 &nbsp;&nbsp; iSpring
+      <img src="https://img.shields.io/badge/Moodle-F98012?style=flat-square&amp;logo=moodle&amp;logoColor=white" alt="Moodle" />
+      <img src="https://img.shields.io/badge/SCORM-334155?style=flat-square" alt="SCORM" />
+      <img src="https://img.shields.io/badge/SSO%20%2F%20SAML-334155?style=flat-square" alt="SSO and SAML" />
+      <img src="https://img.shields.io/badge/Articulate%20Rise%20360-2C3E50?style=flat-square" alt="Articulate Rise 360" />
+      <img src="https://img.shields.io/badge/iSpring-2C3E50?style=flat-square" alt="iSpring" />
     </td>
   </tr>
   <tr>
     <td><strong>Cloud & infrastructure</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/amazonaws" width="18" alt="AWS logo" /> AWS &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/microsoftazure" width="18" alt="Microsoft Azure logo" /> Azure &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/ubuntu" width="18" alt="Ubuntu logo" /> Ubuntu
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" alt="AWS" />
+      <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure" />
+      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu" />
     </td>
   </tr>
   <tr>
     <td><strong>AI & productivity</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/openai" width="18" alt="OpenAI logo" /> ChatGPT &nbsp;&nbsp; AI-assisted development tools
+      <img src="https://img.shields.io/badge/ChatGPT-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="ChatGPT" />
+      <img src="https://img.shields.io/badge/AI--assisted%20development-334155?style=flat-square" alt="AI-assisted development tools" />
     </td>
   </tr>
   <tr>
     <td><strong>Collaboration</strong></td>
     <td>
-      <img src="https://cdn.simpleicons.org/github" width="18" alt="GitHub logo" /> GitHub &nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/microsoftteams" width="18" alt="Microsoft Teams logo" /> Microsoft Teams
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Microsoft%20Teams-6264A7?style=flat-square&amp;logo=microsoftteams&amp;logoColor=white" alt="Microsoft Teams" />
     </td>
   </tr>
 </table>
@@ -150,6 +155,7 @@ I’m curious about how things work and passionate about building things that ma
   &nbsp;·&nbsp;
   <a href="https://github.com/lakshya2103">Find me on GitHub</a>
 </div>
+
 
 
 
