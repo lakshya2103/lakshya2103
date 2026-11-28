@@ -18,7 +18,7 @@ I’m a **Program Specialist with the Global Strategy for Society Program at the
 
 I’m curious about how things work and passionate about building things that matter. I enjoy exploring new ideas and connecting **science, technology, business, and innovation**.
 
-🎓 **Education:** M.S. in Data Science and Artificial Intelligence, BITS Pilani
+🎓 **Education:** M.S. in Data Science and Artificial Intelligence, BITS Pilani (Digital)
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Product+%E2%80%A2+Technology+%E2%80%A2+Innovation;Data+Science+%26+AI;Turning+ideas+into+digital+products" alt="Animated headline: Product, Technology, Innovation, Data Science and AI" />
   <br />
@@ -75,6 +75,7 @@ I’m curious about how things work and passionate about building things that ma
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML" />
       <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS" />
+      <img src="https://img.shields.io/badge/Wix-0C6EFC?style=flat-square&amp;logo=wix&amp;logoColor=white" alt="Wix" />
     </td>
   </tr>
   <tr>
@@ -84,6 +85,7 @@ I’m curious about how things work and passionate about building things that ma
       <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&amp;logo=microsoftexcel&amp;logoColor=white" alt="Excel" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
+      <img src="https://img.shields.io/badge/PostHog-1D4AFF?style=flat-square&amp;logo=posthog&amp;logoColor=white" alt="PostHog" />
     </td>
   </tr>
   <tr>
@@ -93,14 +95,13 @@ I’m curious about how things work and passionate about building things that ma
       <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="Microsoft SQL Server" />
       <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white" alt="Google BigQuery" />
       <img src="https://img.shields.io/badge/AWS%20Glue-232F3E?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" alt="AWS Glue" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
     </td>
   </tr>
   <tr>
     <td><strong>Product & learning platforms</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Moodle-F98012?style=flat-square&amp;logo=moodle&amp;logoColor=white" alt="Moodle" />
-      <img src="https://img.shields.io/badge/SCORM-334155?style=flat-square" alt="SCORM" />
-      <img src="https://img.shields.io/badge/SSO%20%2F%20SAML-334155?style=flat-square" alt="SSO and SAML" />
       <img src="https://img.shields.io/badge/Articulate%20Rise%20360-2C3E50?style=flat-square" alt="Articulate Rise 360" />
       <img src="https://img.shields.io/badge/iSpring-2C3E50?style=flat-square" alt="iSpring" />
     </td>
@@ -111,6 +112,8 @@ I’m curious about how things work and passionate about building things that ma
       <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" alt="AWS" />
       <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure" />
       <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu" />
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
     </td>
   </tr>
   <tr>
@@ -154,6 +157,9 @@ I’m curious about how things work and passionate about building things that ma
   &nbsp;·&nbsp;
   <a href="https://github.com/lakshya2103">Find me on GitHub</a>
 </div>
+
+
+
 
 
 
