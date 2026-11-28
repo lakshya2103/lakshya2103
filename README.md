@@ -58,16 +58,71 @@ I’m curious about how things work and passionate about building things that ma
 
 ## 🧰 Technology toolkit
 
-| Focus | Tools and platforms |
-|---|---|
-| **Programming** | Python · SQL · PHP · JavaScript |
-| **Backend & web** | Laravel · MySQL · HTML · CSS |
-| **Data & analytics** | Power BI · Excel · Python · SQL |
-| **Databases & data platforms** | MySQL · Microsoft SQL Server · Google BigQuery · AWS Glue |
-| **Product & learning platforms** | Moodle · SCORM · SSO/SAML · Articulate Rise 360 · iSpring |
-| **Cloud & infrastructure** | AWS · Azure · Ubuntu |
-| **AI & productivity** | ChatGPT · AI-assisted development tools |
-| **Collaboration** | GitHub · Microsoft Teams |
+<table>
+  <tr>
+    <td width="24%"><strong>Programming</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/python" width="18" alt="Python logo" /> Python &nbsp;&nbsp; <code>SQL</code> &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/php" width="18" alt="PHP logo" /> PHP &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/javascript" width="18" alt="JavaScript logo" /> JavaScript
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & web</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/laravel" width="18" alt="Laravel logo" /> Laravel &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/mysql" width="18" alt="MySQL logo" /> MySQL &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/html5" width="18" alt="HTML5 logo" /> HTML &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/css3" width="18" alt="CSS3 logo" /> CSS
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data & analytics</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/powerbi" width="18" alt="Power BI logo" /> Power BI &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/microsoftexcel" width="18" alt="Microsoft Excel logo" /> Excel &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/python" width="18" alt="Python logo" /> Python &nbsp;&nbsp;
+      <code>SQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Databases & data platforms</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/mysql" width="18" alt="MySQL logo" /> MySQL &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/microsoftsqlserver" width="18" alt="Microsoft SQL Server logo" /> Microsoft SQL Server &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/googlebigquery" width="18" alt="Google BigQuery logo" /> BigQuery &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/amazonaws" width="18" alt="AWS logo" /> AWS Glue
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Product & learning platforms</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/moodle" width="18" alt="Moodle logo" /> Moodle &nbsp;&nbsp;
+      <span>SCORM</span> &nbsp;&nbsp; <span>SSO/SAML</span> &nbsp;&nbsp; Articulate Rise 360 &nbsp;&nbsp; iSpring
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Cloud & infrastructure</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/amazonaws" width="18" alt="AWS logo" /> AWS &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/microsoftazure" width="18" alt="Microsoft Azure logo" /> Azure &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/ubuntu" width="18" alt="Ubuntu logo" /> Ubuntu
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI & productivity</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/openai" width="18" alt="OpenAI logo" /> ChatGPT &nbsp;&nbsp; AI-assisted development tools
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Collaboration</strong></td>
+    <td>
+      <img src="https://cdn.simpleicons.org/github" width="18" alt="GitHub logo" /> GitHub &nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/microsoftteams" width="18" alt="Microsoft Teams logo" /> Microsoft Teams
+    </td>
+  </tr>
+</table>
 
 ## 🌱 What I’m exploring
 
@@ -95,5 +150,6 @@ I’m curious about how things work and passionate about building things that ma
   &nbsp;·&nbsp;
   <a href="https://github.com/lakshya2103">Find me on GitHub</a>
 </div>
+
 
 
