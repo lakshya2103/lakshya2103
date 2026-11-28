@@ -18,7 +18,7 @@ I’m a **Program Specialist with the Global Strategy for Society Program at the
 
 I’m curious about how things work and passionate about building things that matter. I enjoy exploring new ideas and connecting **science, technology, business, and innovation**.
 
-🎓 **Education:** M.S. in Data Science and Artificial Intelligence, BITS Pilani (Digital)
+🎓 **Education:** M.S. in Data Science and Artificial Intelligence, BITS Pilani
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Product+%E2%80%A2+Technology+%E2%80%A2+Innovation;Data+Science+%26+AI;Turning+ideas+into+digital+products" alt="Animated headline: Product, Technology, Innovation, Data Science and AI" />
   <br />
@@ -140,7 +140,6 @@ I’m curious about how things work and passionate about building things that ma
 ## 📈 GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lakshya2103&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=2dd4bf&text_color=cbd5e1&rank_icon=github" alt="GitHub stats for lakshya2103" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshya2103&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" alt="Most used languages by lakshya2103" />
 </div>
 
@@ -155,6 +154,7 @@ I’m curious about how things work and passionate about building things that ma
   &nbsp;·&nbsp;
   <a href="https://github.com/lakshya2103">Find me on GitHub</a>
 </div>
+
 
 
 
