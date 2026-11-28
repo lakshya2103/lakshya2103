@@ -1,7 +1,7 @@
 <!-- Profile README for lakshya2103 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:101827,55:172554,100:0e7490&height=205&section=header&text=LAKSHYA%20V&fontSize=48&fontColor=f8fafc&fontAlignY=42&desc=PRODUCT%20%E2%80%A2%20TECHNOLOGY%20%E2%80%A2%20INNOVATION&descSize=16&descAlignY=69&descColor=cbd5e1" alt="Lakshya Varshney — Product, Technology, and Innovation" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:101827,55:172554,100:0e7490&height=205&section=header&text=LAKSHYA%20VARSHNEY&fontSize=48&fontColor=f8fafc&fontAlignY=42&desc=PRODUCT%20%E2%80%A2%20TECHNOLOGY%20%E2%80%A2%20INNOVATION&descSize=16&descAlignY=69&descColor=cbd5e1" alt="Lakshya Varshney — Product, Technology, and Innovation" />
   <br />
   <strong>Turning ideas into digital products</strong>
   <br /><br />
@@ -90,3 +90,4 @@ I’m curious about how things work and passionate about building things that ma
   &nbsp;·&nbsp;
   <a href="https://github.com/lakshya2103">Find me on GitHub</a>
 </div>
+
