@@ -12,13 +12,18 @@
 
 <br />
 
-## Hey, I’m Lakshya 👋
+## Lakshya Varshney <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="Waving hand" />
 
 I’m a **Program Specialist with the Global Strategy for Society Program at the American Chemical Society (ACS)**. My work sits at the intersection of product, technology, data, and program strategy: improving digital platforms, shaping product direction, and turning complex needs into practical solutions.
 
 I’m curious about how things work and passionate about building things that matter. I enjoy exploring new ideas and connecting **science, technology, business, and innovation**.
 
 🎓 **Education:** M.S. in Data Science and Artificial Intelligence, BITS Pilani (Digital)
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=Product+%E2%80%A2+Technology+%E2%80%A2+Innovation;Data+Science+%26+AI;Turning+ideas+into+digital+products" alt="Animated headline: Product, Technology, Innovation, Data Science and AI" />
+  <br />
+  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="420" alt="Animated digital technology and data visualization" />
+</div>
 
 ## 🧭 What I work on
 
@@ -90,4 +95,5 @@ I’m curious about how things work and passionate about building things that ma
   &nbsp;·&nbsp;
   <a href="https://github.com/lakshya2103">Find me on GitHub</a>
 </div>
+
 
